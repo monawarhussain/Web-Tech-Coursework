@@ -1,0 +1,174 @@
+body {
+    background-image: url("../images/blog.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    font-family: "Open Sans", sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+}
+
+h1, h2, h3 {
+    font-family: "oswald", sans-serif;
+}
+
+header {
+    background-color: #525755;
+    font-size: 20pt;
+}
+
+header ul {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+header li {
+    list-style-type: none;
+    flex: 1;
+    padding: 10pt;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header a {
+    color: skyblue;
+    text-decoration: none;
+    font-family: "lobster two", cursive;
+}
+
+header img {
+    height: 50pt;
+    width: auto;
+}
+
+#blog-article {
+    background-color: lightskyblue;
+    margin-top: 10pt;
+    flex: 1;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-areas: "blog-header blog-header"
+                         "blog-desc logout"
+                         "blog-content blog-content"
+                         "blog-form blog-form";
+}
+
+#blog-header {
+    grid-area: blog-header;
+}
+
+#blog-header h1 {
+    background-color: #525755;
+    margin: 0;
+    padding: 20pt;
+}
+
+#blog-header p {
+    padding: 20pt;
+    color: black;
+    font-size: 15pt;
+}
+
+#blog-body {
+    grid-area: blog-desc;
+    padding: 20pt;
+    color: black;
+    font-size: 15pt;
+}
+
+#blog-entries {
+    grid-area: blog-content;
+    padding: 20pt;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: stretch;
+    gap: 20pt;
+}
+
+.blog-entry {
+    background-color: #525755;
+    color: white;
+    padding: 20pt;
+    border-radius: 8pt;
+    flex: 1 1 calc(50% - 10pt);
+    min-width: 300pt;
+    box-shadow: 0 4pt 6pt rgba(0, 0, 0, 0.3);
+}
+
+.blog-entry h2 {
+    margin-top: 0;
+    color: skyblue;
+    font-size: 22pt;
+}
+
+.blog-entry p {
+    line-height: 1.6;
+    margin: 10pt 0;
+}
+
+.entry-date {
+    font-size: 11pt;
+    color: #a8d8ff;
+    font-style: italic;
+}
+
+#logout-aside {
+    grid-area: logout;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20pt;
+    background-color: #525755;
+    border-radius: 5pt;
+    font-family: "lobster two", cursive;
+    margin: 10pt;
+    gap: 10pt;
+    box-shadow: 0 4pt 6pt rgba(0, 0, 0, 0.3);
+}
+
+#logout-aside p, #logout-aside a {
+    text-align: center;
+}
+
+#logout-aside p a {
+    display: inline-block;
+    margin-top: 10pt;
+}
+
+#logout-aside a {
+    text-decoration: none;
+    color: skyblue;
+}
+
+#blog-form {
+    grid-area: blog-form;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4pt 6pt rgba(0, 0, 0, 0.3);
+}
+
+#blog-form a {
+    text-align: center;
+    font-size: 20pt;
+    background-color: #525755;
+    border-radius: 5pt;
+    font-family: "lobster two", cursive;
+    margin: 10pt;
+    padding: 10pt;
+    gap: 10pt;
+    text-decoration: none;
+    color: skyblue;
+}
+
+footer {
+    background-color: #525755;
+    color: white;
+    text-align: left;
+    padding: 10pt;
+    margin-top: 20pt;
+}

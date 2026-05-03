@@ -1,0 +1,78 @@
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-image: url("../images/background.avif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: grid;
+    grid-template-areas: "header"
+                         "main"
+                         "footer";
+}
+
+header {
+    background-color:#525755;
+    color: skyblue;
+    font-size: 20pt;
+    grid-area: "header";
+}
+
+ul {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+li {
+    list-style-type: none;
+    flex: 1;
+    padding: 10pt;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+a {
+    color: skyblue;
+    text-decoration: none;
+    font-family: "lobster two", cursive;
+}
+
+h1 {
+    font-family: "oswald", sans-serif;
+}
+
+article {
+    display: flex;
+    flex-direction: column;
+    gap: 10pt;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    color: skyblue;
+    grid-area: "main";
+}
+
+figcaption {
+    text-align: center;
+}
+
+button {
+    background-color: rgba(0, 0, 0, 0);
+    color: white;
+    border: 1pt solid rgb(40, 94, 209);
+    border-radius: 20%;
+    padding: 10pt;
+    font-size: 20pt;
+}
+
+header img {
+    height: 50pt;
+    width: auto;
+}
+
+footer {
+    background-color: #525755;
+    color: skyblue;
+    text-align: left;
+    padding: 10pt;
+}

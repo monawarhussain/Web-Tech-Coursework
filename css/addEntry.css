@@ -1,0 +1,191 @@
+body {
+    font-family: "Open Sans", sans-serif;
+    background-image: linear-gradient(rgba(12, 19, 31, 0.88), rgba(12, 19, 31, 0.88)), url("../images/background.avif");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: skyblue;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+h1, h2, h3 {
+    font-family: "oswald", sans-serif;
+}
+
+header {
+    background-color: #525755;
+    font-size: 20pt;
+}
+
+header ul {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+header li {
+    list-style-type: none;
+    flex: 1;
+    padding: 10pt;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header a {
+    color: skyblue;
+    text-decoration: none;
+    font-family: "lobster two", cursive;
+}
+
+header img {
+    height: 50pt;
+    width: auto;
+}
+
+#add-post-article {
+    flex: 1;
+    margin: 12pt;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: 12pt;
+}
+
+#add-post-header {
+    background-color: #525755;
+    border-radius: 10pt;
+    padding: 16pt;
+}
+
+#add-post-header h1 {
+    margin: 0;
+}
+
+#add-post-header p {
+    margin-top: 10pt;
+    color: #d5e8ff;
+}
+
+#add-post-form-section {
+    background-color: rgba(82, 87, 85, 0.95);
+    border-radius: 10pt;
+    padding: 16pt;
+}
+
+form {
+    width: 100%;
+}
+
+fieldset {
+    border: 1pt solid #89bdf1;
+    border-radius: 10pt;
+    padding: 14pt;
+}
+
+legend {
+    background-color: navy;
+    color: skyblue;
+    border-radius: 8pt;
+    padding: 8pt 12pt;
+    font-family: "oswald", sans-serif;
+}
+
+.form-row {
+    display: flex;
+    flex-direction: column;
+    gap: 8pt;
+    margin-bottom: 16pt;
+}
+
+.form-row label {
+    color: #d8ecff;
+    font-weight: 600;
+}
+
+input, select, textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10pt;
+    border: 1pt solid #9bc9f7;
+    border-radius: 8pt;
+    background-color: #f7fbff;
+    color: #10263d;
+    font-size: 12pt;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 320px;
+}
+
+/* Highlight empty/invalid fields */
+input.invalid, textarea.invalid {
+    border: 2pt solid #ff6b6b;
+    box-shadow: 0 0 8pt rgba(255, 107, 107, 0.35);
+    background-color: #fff5f5;
+}
+
+#button-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 10pt;
+    align-items: center;
+}
+
+button {
+    border: none;
+    border-radius: 8pt;
+    padding: 10pt 14pt;
+    font-family: "lobster two", cursive;
+    font-size: 14pt;
+    cursor: pointer;
+}
+
+button.primary {
+    background-color: navy;
+    color: skyblue;
+}
+
+button.secondary {
+    background-color: #1f3f63;
+    color: #c3e2ff;
+    margin-right: auto;
+}
+
+button:hover {
+    filter: brightness(1.08);
+}
+
+footer {
+    background-color: #525755;
+    color: skyblue;
+    text-align: left;
+    padding: 10pt;
+    margin-top: 16pt;
+}
+
+@media (max-width: 900px) {
+    header ul {
+        flex-wrap: wrap;
+        gap: 6pt;
+    }
+
+    header li {
+        flex: 0 0 auto;
+    }
+
+    #add-post-article {
+        margin: 8pt;
+    }
+
+    #button-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    button {
+        width: 100%;
+    }
+}

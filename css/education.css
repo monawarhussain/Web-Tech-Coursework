@@ -1,0 +1,98 @@
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-image: url('../images/me.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color:#525755;
+    color: skyblue;
+    font-size: 20pt;
+}
+
+ul {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+li {
+    list-style-type: none;
+    flex: 1;
+    padding: 10pt;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+a {
+    color: skyblue;
+    text-decoration: none;
+    font-family: "lobster two", cursive;
+}
+
+header img {
+    height: 50pt;
+    width: auto;
+}
+
+article {
+    background-color: skyblue;
+    margin: 10pt;
+    margin-right: 40%;
+    margin-left: 0pt;
+    padding: 5pt;
+}
+
+section {
+    display: grid;
+    grid-template-areas: 
+        "h2 img"
+        "qualification img"
+        "date img";
+    background-color: #525755;
+    color: skyblue;
+    margin: 10pt;
+    margin-right: 20%;
+    margin-left: 0pt;
+    padding: 20pt;
+    border: #525755 solid 1pt;
+    border-radius: 10pt;
+    box-shadow: 0 4pt 6pt rgba(0, 0, 0, 0.3);
+}
+
+section h2 {
+    grid-area: h2;
+    font-family: "oswald", sans-serif;
+}
+
+section .qualification {
+    grid-area: qualification;
+}
+
+section .date {
+    grid-area: date;
+}
+
+section figure {
+    grid-area: img;
+}
+
+section img {
+    width: 100%;
+    height: auto;
+}
+
+h1 {
+    font-family: "oswald", sans-serif;
+}
+
+footer {
+    background-color: #525755;
+    color: skyblue;
+    text-align: left;
+    padding: 10pt;
+    margin-top: auto;
+}

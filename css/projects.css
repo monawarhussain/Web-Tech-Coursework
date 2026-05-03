@@ -1,0 +1,107 @@
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-image: url('../images/portfolio-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    display: grid;
+    grid-template-areas: "header"
+                         "nav"
+                         "main"
+                         "footer";
+}
+
+h1, h2, h3 {
+    font-family: "oswald", sans-serif;
+}
+
+img {
+    height: 216pt;
+    width: 384pt;
+}
+
+header {
+    background-color:#525755;
+    color: skyblue;
+    font-size: 20pt;
+    grid-area: "header";
+}
+
+header ul {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+header li {
+    list-style-type: none;
+    flex: 1;
+    padding: 10pt;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header a {
+    color: skyblue;
+    text-decoration: none;
+    font-family: "lobster two", cursive;
+}
+
+header img {
+    height: 50pt;
+    width: auto;
+}
+
+nav {
+    background-color: gray;
+    color: skyblue;
+    padding: 10pt;
+    margin: 10pt;
+    display: inline-block;
+    width: fit-content;
+    grid-area: "nav";
+}
+
+nav h3 {
+    margin: -10pt -10pt 0 -10pt;
+    padding: 10pt;
+    background-color: #525755;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10pt;
+    margin: 10pt;
+    font-family: "lobster two", cursive;
+    text-decoration: none;
+}
+
+article {
+    background-color: #525755;
+    color: navy;
+    margin: 10pt;
+    padding: 0pt;
+    border-radius: 10pt;
+    grid-area: "main";
+}
+
+#projects-header {
+    padding: 0pt 0pt 0pt 10pt;
+    color: skyblue;
+}
+
+#projects-body {
+    background-color: lightgray;
+    padding: 0pt 0pt 10pt 10pt;
+    margin: 0;
+    border-bottom-right-radius: 10pt;
+    border-bottom-left-radius: 10pt;
+}
+
+footer {
+    background-color: #525755;
+    color: skyblue;
+    text-align: left;
+    padding: 10pt;
+    grid-area: "footer";
+}
